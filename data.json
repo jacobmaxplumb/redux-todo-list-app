@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "9c1f",
+      "text": "Get Food",
+      "completed": true
+    },
+    {
+      "id": "26d8",
+      "text": "abc",
+      "completed": true
+    },
+    {
+      "text": "something",
+      "completed": true,
+      "id": "9960"
+    }
+  ]
+}
